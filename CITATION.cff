@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Personal Financial Health, Cash Management & Credit — Group Assignment (BFC2163 Personal Financial Planning)"
+message: "If you use this assignment, please cite it as below."
+type: report
+authors:
+  - family-names: Htar Kyaw
+    given-names: Eaint Thet
+    affiliation: Albukhary International University
+  - family-names: Hosen
+    given-names: Abul
+    orcid: https://orcid.org/0009-0008-4987-6077
+    affiliation: Albukhary International University
+  - family-names: Myo Thuzar
+    given-names: Theint Theint
+    affiliation: Albukhary International University
+  - family-names: Oo
+    given-names: Phyu Sin
+    affiliation: Albukhary International University
+license: CC-BY-4.0
